@@ -13,7 +13,7 @@ const headlineLinks = ['Newsletter', 'Topics', 'Reactions']
         <path d="M6 26 L6 6 L11 6 L20 17 L20 6 L26 6 L26 26 L21 26 L12 15 L12 26 Z" fill="#f4361e" />
       </svg>
       <span class="text-[19px] font-extrabold tracking-tight leading-none">
-        <span class="text-slate-900">NEWS</span><span class="text-slate-500">BREAK</span>
+        <span class="text-slate-900">NEWS</span><span class="text-slate-500">PAPER</span>
       </span>
     </NuxtLink>
 
